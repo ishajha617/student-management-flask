@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Student List</h2>
+
+<div style="text-align:center; margin-bottom:20px;">
+    <a href="/add">Add Student</a>
+</div>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Age</th>
+<th>Course</th>
+<th>Action</th>
+</tr>
+
+{% for s in students %}
+<tr>
+<td>{{s.id}}</td>
+<td>{{s.name}}</td>
+<td>{{s.age}}</td>
+<td>{{s.course}}</td>
+<td>
+<a href="/edit/{{s.id}}">Edit</a>
+<a href="/delete/{{s.id}}">Delete</a>
+</td>
+</tr>
+{% endfor %}
+</table>
+
+</body>
+</html>

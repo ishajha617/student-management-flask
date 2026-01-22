@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Edit Student</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Edit Student</h2>
+<form method="post">
+<input name="name" value="{{student.name}}">
+<input name="age" value="{{student.age}}">
+<input name="course" value="{{student.course}}">
+<button type="submit">Update</button>
+</form>
+
+</body>
+</html>
